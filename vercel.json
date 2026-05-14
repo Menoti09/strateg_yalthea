@@ -1,0 +1,14 @@
+{
+  "routes": [
+    { "src": "/api/chat", "dest": "/api/chat.js" },
+    { "src": "/", "dest": "/index.html" },
+    { "src": "/plataforma", "dest": "/plataforma.html" },
+    { "src": "/dashboard", "dest": "/dashboard.html" },
+    { "src": "/precificacao", "dest": "/precificacao.html" },
+    { "src": "/radar", "dest": "/radar.html" },
+    { "src": "/tributario", "dest": "/tributario.html" },
+    { "src": "/fluxo", "dest": "/fluxo.html" },
+    { "src": "/chat", "dest": "/chat.html" },
+    { "src": "/(.*)", "dest": "/$1" }
+  ]
+}
